@@ -1,0 +1,65 @@
+[
+  {
+    "_id": "C001",
+    "fullName": "Aditi Sharma",
+    "city": "Delhi",
+    "customerSegment": "Regular",
+    "phone": "+91-98XXXXXX01"
+  },
+  {
+    "_id": "C002",
+    "fullName": "Rahul Mehta",
+    "city": "Noida",
+    "customerSegment": "New",
+    "phone": "+91-98XXXXXX02"
+  },
+  {
+    "_id": "C003",
+    "fullName": "Neha Kapoor",
+    "city": "Gurugram",
+    "customerSegment": "Regular",
+    "phone": "+91-98XXXXXX03"
+  },
+  {
+    "_id": "C004",
+    "fullName": "Arjun Verma",
+    "city": "Delhi",
+    "customerSegment": "Regular",
+    "phone": "+91-98XXXXXX04"
+  },
+  {
+    "_id": "C005",
+    "fullName": "Sana Khan",
+    "city": "Faridabad",
+    "customerSegment": "New",
+    "phone": "+91-98XXXXXX05"
+  },
+  {
+    "_id": "C006",
+    "fullName": "Vivek Rao",
+    "city": "Gurugram",
+    "customerSegment": "Regular",
+    "phone": "+91-98XXXXXX06"
+  },
+  {
+    "_id": "C007",
+    "fullName": "Isha Malhotra",
+    "city": "Delhi",
+    "customerSegment": "Occasional",
+    "phone": null
+  },
+  {
+    "_id": "C008",
+    "fullName": "Kabir Sethi",
+    "city": "Noida",
+    "customerSegment": "Occasional",
+    "phone": "+91-98XXXXXX08"
+  },
+  {
+    "_id": "C003",
+    "fullName": "Neha Kapoor",
+    "city": "Gurugram",
+    "customerSegment": "Regular",
+    "phone": "+91-98XXXXXX03"
+  }
+]

@@ -1,0 +1,5 @@
+[
+  {
+    "$count": "total_records"
+  }
+]

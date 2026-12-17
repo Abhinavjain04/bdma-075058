@@ -1,0 +1,19 @@
+[
+  {
+    "$group": {
+      "_id": null,
+      "total_records": {
+        "$sum": 1
+      },
+      "total_rentals": {
+        "$sum": "$cnt"
+      },
+      "casual_rentals": {
+        "$sum": "$casual"
+      },
+      "registered_rentals": {
+        "$sum": "$registered"
+      }
+    }
+  }
+]

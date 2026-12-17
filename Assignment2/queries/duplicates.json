@@ -1,0 +1,20 @@
+[
+  {
+    "$group": {
+      "_id": "$instant",
+      "count": {
+        "$sum": 1
+      }
+    }
+  },
+  {
+    "$match": {
+      "count": {
+        "$gt": 1
+      }
+    }
+  },
+  {
+    "$count": "duplicate_records"
+  }
+]

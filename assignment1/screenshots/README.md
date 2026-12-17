@@ -1,0 +1,1 @@
+Place only screenshots actually captured in your MongoDB Compass session here. Use selected, combined evidence where possible; scripts and data files are the primary reproducible artefacts. See `../docs/evidence_checklist.md` for the short recommended set. Do not commit screenshots containing a connection URI, username/password or private machine information.

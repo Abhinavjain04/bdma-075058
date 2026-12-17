@@ -1,0 +1,90 @@
+[
+  {
+    "$match": {
+      "$expr": {
+        "$or": [
+          {
+            "$eq": [
+              {
+                "$ifNull": [
+                  "$dteday",
+                  null
+                ]
+              },
+              null
+            ]
+          },
+          {
+            "$eq": [
+              {
+                "$ifNull": [
+                  "$hr",
+                  null
+                ]
+              },
+              null
+            ]
+          },
+          {
+            "$eq": [
+              {
+                "$ifNull": [
+                  "$temp",
+                  null
+                ]
+              },
+              null
+            ]
+          },
+          {
+            "$eq": [
+              {
+                "$ifNull": [
+                  "$hum",
+                  null
+                ]
+              },
+              null
+            ]
+          },
+          {
+            "$eq": [
+              {
+                "$ifNull": [
+                  "$casual",
+                  null
+                ]
+              },
+              null
+            ]
+          },
+          {
+            "$eq": [
+              {
+                "$ifNull": [
+                  "$registered",
+                  null
+                ]
+              },
+              null
+            ]
+          },
+          {
+            "$eq": [
+              {
+                "$ifNull": [
+                  "$cnt",
+                  null
+                ]
+              },
+              null
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "$count": "missing_records"
+  }
+]

@@ -1,0 +1,36 @@
+[
+  {
+    "$group": {
+      "_id": null,
+      "total_records": {
+        "$sum": 1
+      },
+      "incorrect_totals": {
+        "$sum": {
+          "$cond": [
+            {
+              "$eq": [
+                {
+                  "$add": [
+                    "$casual",
+                    "$registered"
+                  ]
+                },
+                "$cnt"
+              ]
+            },
+            0,
+            1
+          ]
+        }
+      }
+    }
+  },
+  {
+    "$project": {
+      "_id": 0,
+      "total_records": 1,
+      "incorrect_totals": 1
+    }
+  }
+]

@@ -1,0 +1,66 @@
+[
+  {
+    "_id": "P001",
+    "productName": "Rice",
+    "category": "Staples",
+    "unit": "5 kg bag",
+    "unitPrice": 320.0,
+    "active": true
+  },
+  {
+    "_id": "P002",
+    "productName": "Milk",
+    "category": "Dairy",
+    "unit": "1 litre pack",
+    "unitPrice": 62.0,
+    "active": true
+  },
+  {
+    "_id": "P003",
+    "productName": "Tea",
+    "category": "Beverages",
+    "unit": "250 g pack",
+    "unitPrice": 145.0,
+    "active": true
+  },
+  {
+    "_id": "P004",
+    "productName": "Bread",
+    "category": "Bakery",
+    "unit": "400 g loaf",
+    "unitPrice": 45.0,
+    "active": true
+  },
+  {
+    "_id": "P005",
+    "productName": "Apples",
+    "category": "Produce",
+    "unit": "1 kg pack",
+    "unitPrice": 180.0,
+    "active": true
+  },
+  {
+    "_id": "P006",
+    "productName": "Cooking Oil",
+    "category": "Staples",
+    "unit": "1 litre bottle",
+    "unitPrice": 155.0,
+    "active": true
+  },
+  {
+    "_id": "P007",
+    "productName": "Coffee",
+    "category": "beverages",
+    "unit": "200 g pack",
+    "unitPrice": 210.0,
+    "active": true
+  },
+  {
+    "_id": "P008",
+    "productName": "Eggs",
+    "category": "Dairy",
+    "unit": "12-piece tray",
+    "unitPrice": 90.0,
+    "active": true
+  }
+]

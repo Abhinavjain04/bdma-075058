@@ -1,0 +1,21 @@
+[
+  {
+    "$group": {
+      "_id": "$weathersit",
+      "total_rentals": {
+        "$sum": "$cnt"
+      },
+      "average_rentals": {
+        "$avg": "$cnt"
+      },
+      "total_records": {
+        "$sum": 1
+      }
+    }
+  },
+  {
+    "$sort": {
+      "average_rentals": -1
+    }
+  }
+]

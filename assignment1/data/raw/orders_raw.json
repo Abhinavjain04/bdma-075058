@@ -1,0 +1,349 @@
+[
+  {
+    "_id": "O1001",
+    "customerId": "C001",
+    "orderDate": {
+      "$date": "2026-10-01T10:15:00Z"
+    },
+    "status": "completed",
+    "items": [
+      {
+        "productId": "P001",
+        "productName": "Rice",
+        "quantity": 1,
+        "unitPrice": 320.0
+      },
+      {
+        "productId": "P002",
+        "productName": "Milk",
+        "quantity": 2,
+        "unitPrice": 62.0
+      }
+    ],
+    "totalAmount": 444.0
+  },
+  {
+    "_id": "O1002",
+    "customerId": "C002",
+    "orderDate": {
+      "$date": "2026-10-02T12:30:00Z"
+    },
+    "status": "completed",
+    "items": [
+      {
+        "productId": "P003",
+        "productName": "Tea",
+        "quantity": 1,
+        "unitPrice": 145.0
+      },
+      {
+        "productId": "P004",
+        "productName": "Bread",
+        "quantity": 2,
+        "unitPrice": 45.0
+      }
+    ],
+    "totalAmount": 230.0
+  },
+  {
+    "_id": "O1003",
+    "customerId": "C003",
+    "orderDate": {
+      "$date": "2026-10-04T09:05:00Z"
+    },
+    "status": "shipped",
+    "items": [
+      {
+        "productId": "P005",
+        "productName": "Apples",
+        "quantity": 2,
+        "unitPrice": 180.0
+      },
+      {
+        "productId": "P008",
+        "productName": "Eggs",
+        "quantity": 1,
+        "unitPrice": 90.0
+      }
+    ],
+    "totalAmount": 450.0
+  },
+  {
+    "_id": "O1004",
+    "customerId": "C004",
+    "orderDate": {
+      "$date": "2026-10-07T17:45:00Z"
+    },
+    "status": "completed",
+    "items": [
+      {
+        "productId": "P006",
+        "productName": "Cooking Oil",
+        "quantity": 1,
+        "unitPrice": 155.0
+      },
+      {
+        "productId": "P001",
+        "productName": "Rice",
+        "quantity": 1,
+        "unitPrice": 320.0
+      }
+    ],
+    "totalAmount": 475.0
+  },
+  {
+    "_id": "O1005",
+    "customerId": "C005",
+    "orderDate": {
+      "$date": "2026-10-08T11:20:00Z"
+    },
+    "status": "cancelled",
+    "items": [
+      {
+        "productId": "P007",
+        "productName": "Coffee",
+        "quantity": 1,
+        "unitPrice": 210.0
+      }
+    ],
+    "totalAmount": 210.0
+  },
+  {
+    "_id": "O1006",
+    "customerId": "C006",
+    "orderDate": {
+      "$date": "2026-10-10T14:10:00Z"
+    },
+    "status": "completed",
+    "items": [
+      {
+        "productId": "P002",
+        "productName": "Milk",
+        "quantity": 3,
+        "unitPrice": 62.0
+      },
+      {
+        "productId": "P004",
+        "productName": "Bread",
+        "quantity": 1,
+        "unitPrice": 45.0
+      }
+    ],
+    "totalAmount": 231.0
+  },
+  {
+    "_id": "O1007",
+    "customerId": "C007",
+    "orderDate": {
+      "$date": "2026-10-11T16:00:00Z"
+    },
+    "status": "pending",
+    "items": [
+      {
+        "productId": "P003",
+        "productName": "Tea",
+        "quantity": 2,
+        "unitPrice": 145.0
+      }
+    ],
+    "totalAmount": 290.0
+  },
+  {
+    "_id": "O1008",
+    "customerId": "C008",
+    "orderDate": {
+      "$date": "2026-10-13T13:25:00Z"
+    },
+    "status": "completed",
+    "items": [
+      {
+        "productId": "P005",
+        "productName": "Apples",
+        "quantity": 1,
+        "unitPrice": 180.0
+      },
+      {
+        "productId": "P007",
+        "productName": "Coffee",
+        "quantity": 1,
+        "unitPrice": 210.0
+      }
+    ],
+    "totalAmount": 390.0
+  },
+  {
+    "_id": "O1009",
+    "customerId": "C001",
+    "orderDate": {
+      "$date": "2026-10-15T10:40:00Z"
+    },
+    "status": "completed",
+    "items": [
+      {
+        "productId": "P006",
+        "productName": "Cooking Oil",
+        "quantity": 2,
+        "unitPrice": 155.0
+      }
+    ],
+    "totalAmount": 310.0
+  },
+  {
+    "_id": "O1010",
+    "customerId": "C002",
+    "orderDate": {
+      "$date": "2026-10-18T18:05:00Z"
+    },
+    "status": "returned",
+    "items": [
+      {
+        "productId": "P008",
+        "productName": "Eggs",
+        "quantity": 1,
+        "unitPrice": 90.0
+      },
+      {
+        "productId": "P004",
+        "productName": "Bread",
+        "quantity": 1,
+        "unitPrice": 45.0
+      }
+    ],
+    "totalAmount": 135.0
+  },
+  {
+    "_id": "O1011",
+    "customerId": "C003",
+    "orderDate": {
+      "$date": "2026-10-22T09:50:00Z"
+    },
+    "status": "completed",
+    "items": [
+      {
+        "productId": "P001",
+        "productName": "Rice",
+        "quantity": 2,
+        "unitPrice": 320.0
+      }
+    ],
+    "totalAmount": 640.0
+  },
+  {
+    "_id": "O1012",
+    "customerId": "C004",
+    "orderDate": "24/10/2026 12:00",
+    "status": "shipped",
+    "items": [
+      {
+        "productId": "P003",
+        "productName": "Tea",
+        "quantity": 1,
+        "unitPrice": 145.0
+      },
+      {
+        "productId": "P002",
+        "productName": "Milk",
+        "quantity": 1,
+        "unitPrice": 62.0
+      }
+    ],
+    "totalAmount": 207.0
+  },
+  {
+    "_id": "O1013",
+    "customerId": "C005",
+    "orderDate": {
+      "$date": "2026-10-25T15:30:00Z"
+    },
+    "status": "Completed",
+    "items": [
+      {
+        "productId": "P004",
+        "productName": "Bread",
+        "quantity": 3,
+        "unitPrice": 45.0
+      }
+    ],
+    "totalAmount": 135.0
+  },
+  {
+    "_id": "O1014",
+    "customerId": "C006",
+    "orderDate": {
+      "$date": "2026-10-27T19:15:00Z"
+    },
+    "status": "completed",
+    "items": [
+      {
+        "productId": "P005",
+        "productName": "Apples",
+        "quantity": 1,
+        "unitPrice": 180.0
+      },
+      {
+        "productId": "P008",
+        "productName": "Eggs",
+        "quantity": 2,
+        "unitPrice": 90.0
+      }
+    ],
+    "totalAmount": 360.0
+  },
+  {
+    "_id": "O1008",
+    "customerId": "C008",
+    "orderDate": {
+      "$date": "2026-10-13T13:25:00Z"
+    },
+    "status": "completed",
+    "items": [
+      {
+        "productId": "P005",
+        "productName": "Apples",
+        "quantity": 1,
+        "unitPrice": 180.0
+      },
+      {
+        "productId": "P007",
+        "productName": "Coffee",
+        "quantity": 1,
+        "unitPrice": 210.0
+      }
+    ],
+    "totalAmount": 390.0
+  },
+  {
+    "_id": "O1015",
+    "customerId": "C007",
+    "orderDate": {
+      "$date": "2026-10-28T10:00:00Z"
+    },
+    "status": "pending",
+    "items": [
+      {
+        "productId": "P002",
+        "productName": "Milk",
+        "quantity": 0,
+        "unitPrice": 62.0
+      }
+    ],
+    "totalAmount": 0.0
+  },
+  {
+    "_id": "O1016",
+    "customerId": "C999",
+    "orderDate": {
+      "$date": "2026-10-29T11:00:00Z"
+    },
+    "status": "completed",
+    "items": [
+      {
+        "productId": "P004",
+        "productName": "Bread",
+        "quantity": 1,
+        "unitPrice": 45.0
+      }
+    ],
+    "totalAmount": 45.0
+  }
+]

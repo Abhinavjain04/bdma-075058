@@ -1,0 +1,220 @@
+{
+  "validation": {
+    "records": 17379,
+    "missing_or_blank_rows": 0,
+    "duplicate_ID_groups": 0,
+    "invalid_range_rows": 0,
+    "arithmetic_mismatches": 0,
+    "duplicate_date_hour_groups": 0
+  },
+  "peak_hours": [
+    {
+      "_id": 17,
+      "total_rentals": 336860,
+      "average_rentals": 461.45205479452056,
+      "total_records": 730
+    },
+    {
+      "_id": 18,
+      "total_rentals": 309772,
+      "average_rentals": 425.510989010989,
+      "total_records": 728
+    },
+    {
+      "_id": 8,
+      "total_rentals": 261001,
+      "average_rentals": 359.01100412654745,
+      "total_records": 727
+    },
+    {
+      "_id": 16,
+      "total_rentals": 227748,
+      "average_rentals": 311.9835616438356,
+      "total_records": 730
+    },
+    {
+      "_id": 19,
+      "total_rentals": 226789,
+      "average_rentals": 311.52335164835165,
+      "total_records": 728
+    }
+  ],
+  "all_hours": [
+    {
+      "_id": 0,
+      "total_rentals": 39130,
+      "average_rentals": 53.89807162534435,
+      "total_records": 726
+    },
+    {
+      "_id": 1,
+      "total_rentals": 24164,
+      "average_rentals": 33.3756906077348,
+      "total_records": 724
+    },
+    {
+      "_id": 2,
+      "total_rentals": 16352,
+      "average_rentals": 22.86993006993007,
+      "total_records": 715
+    },
+    {
+      "_id": 3,
+      "total_rentals": 8174,
+      "average_rentals": 11.727403156384504,
+      "total_records": 697
+    },
+    {
+      "_id": 4,
+      "total_rentals": 4428,
+      "average_rentals": 6.352941176470588,
+      "total_records": 697
+    },
+    {
+      "_id": 5,
+      "total_rentals": 14261,
+      "average_rentals": 19.88981868898187,
+      "total_records": 717
+    },
+    {
+      "_id": 6,
+      "total_rentals": 55132,
+      "average_rentals": 76.04413793103448,
+      "total_records": 725
+    },
+    {
+      "_id": 7,
+      "total_rentals": 154171,
+      "average_rentals": 212.0646492434663,
+      "total_records": 727
+    },
+    {
+      "_id": 8,
+      "total_rentals": 261001,
+      "average_rentals": 359.01100412654745,
+      "total_records": 727
+    },
+    {
+      "_id": 9,
+      "total_rentals": 159438,
+      "average_rentals": 219.30949105914718,
+      "total_records": 727
+    },
+    {
+      "_id": 10,
+      "total_rentals": 126257,
+      "average_rentals": 173.6685006877579,
+      "total_records": 727
+    },
+    {
+      "_id": 11,
+      "total_rentals": 151320,
+      "average_rentals": 208.1430536451169,
+      "total_records": 727
+    },
+    {
+      "_id": 12,
+      "total_rentals": 184414,
+      "average_rentals": 253.31593406593407,
+      "total_records": 728
+    },
+    {
+      "_id": 13,
+      "total_rentals": 184919,
+      "average_rentals": 253.66117969821673,
+      "total_records": 729
+    },
+    {
+      "_id": 14,
+      "total_rentals": 175652,
+      "average_rentals": 240.94924554183814,
+      "total_records": 729
+    },
+    {
+      "_id": 15,
+      "total_rentals": 183149,
+      "average_rentals": 251.2331961591221,
+      "total_records": 729
+    },
+    {
+      "_id": 16,
+      "total_rentals": 227748,
+      "average_rentals": 311.9835616438356,
+      "total_records": 730
+    },
+    {
+      "_id": 17,
+      "total_rentals": 336860,
+      "average_rentals": 461.45205479452056,
+      "total_records": 730
+    },
+    {
+      "_id": 18,
+      "total_rentals": 309772,
+      "average_rentals": 425.510989010989,
+      "total_records": 728
+    },
+    {
+      "_id": 19,
+      "total_rentals": 226789,
+      "average_rentals": 311.52335164835165,
+      "total_records": 728
+    },
+    {
+      "_id": 20,
+      "total_rentals": 164550,
+      "average_rentals": 226.03021978021977,
+      "total_records": 728
+    },
+    {
+      "_id": 21,
+      "total_rentals": 125445,
+      "average_rentals": 172.31456043956044,
+      "total_records": 728
+    },
+    {
+      "_id": 22,
+      "total_rentals": 95612,
+      "average_rentals": 131.33516483516485,
+      "total_records": 728
+    },
+    {
+      "_id": 23,
+      "total_rentals": 63941,
+      "average_rentals": 87.83104395604396,
+      "total_records": 728
+    }
+  ],
+  "weather": [
+    {
+      "_id": 1,
+      "total_rentals": 2338173,
+      "average_rentals": 204.8692718829405,
+      "total_records": 11413
+    },
+    {
+      "_id": 2,
+      "total_rentals": 795952,
+      "average_rentals": 175.16549295774647,
+      "total_records": 4544
+    },
+    {
+      "_id": 3,
+      "total_rentals": 158331,
+      "average_rentals": 111.57928118393235,
+      "total_records": 1419
+    },
+    {
+      "_id": 4,
+      "total_rentals": 223,
+      "average_rentals": 74.33333333333333,
+      "total_records": 3
+    }
+  ],
+  "reconciliation": {
+    "total_records": 17379,
+    "total_rentals": 3292679,
+    "casual_rentals": 620017,
+    "registered_rentals": 2672662
+  }
+}

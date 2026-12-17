@@ -1,0 +1,24 @@
+[
+  {
+    "$group": {
+      "_id": "$hr",
+      "total_rentals": {
+        "$sum": "$cnt"
+      },
+      "average_rentals": {
+        "$avg": "$cnt"
+      },
+      "total_records": {
+        "$sum": 1
+      }
+    }
+  },
+  {
+    "$sort": {
+      "total_rentals": -1
+    }
+  },
+  {
+    "$limit": 5
+  }
+]
