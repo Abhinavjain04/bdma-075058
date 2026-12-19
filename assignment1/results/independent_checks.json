@@ -1,0 +1,39 @@
+{
+  "method": "Independent calculations from committed cleaned JSON; not a live MongoDB run",
+  "customers": 8,
+  "products": 8,
+  "orders": 14,
+  "lineItems": 23,
+  "statusCounts": {
+    "cancelled": 1,
+    "completed": 9,
+    "pending": 1,
+    "returned": 1,
+    "shipped": 2
+  },
+  "topOrders": [
+    {
+      "order": "O1011",
+      "totalAmount": 640
+    },
+    {
+      "order": "O1004",
+      "totalAmount": 475
+    },
+    {
+      "order": "O1003",
+      "totalAmount": 450
+    },
+    {
+      "order": "O1001",
+      "totalAmount": 444
+    }
+  ],
+  "invalid": {
+    "duplicateIds": 0,
+    "brokenCustomerRefs": 0,
+    "brokenProductRefs": 0,
+    "invalidQuantities": 0,
+    "totalMismatches": 0
+  }
+}
